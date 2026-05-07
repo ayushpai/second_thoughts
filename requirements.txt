@@ -1,0 +1,14 @@
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.3.0+cu121
+torchvision==0.18.0+cu121
+transformers==4.41.0
+datasets==2.19.0
+accelerate==0.30.0
+safetensors==0.4.3
+numpy==1.26.4
+tqdm==4.66.4
+einops==0.8.0
+fsspec[http]<=2024.3.1
+
+# flash-attn must be installed separately (pre-built wheel, --no-deps to avoid torch upgrade):
+# pip install --no-deps "https://github.com/Dao-AILab/flash-attention/releases/download/v2.6.3/flash_attn-2.6.3%2Bcu118torch2.3cxx11abiFALSE-cp311-cp311-linux_x86_64.whl"

@@ -1,0 +1,9 @@
+config_key,tau,num_diffusion_steps,draft_full_ppl,full_ppl,ppl_delta,masked_ppl,improvement_fraction,mean_mask_fraction,wallclock_seconds
+tau=0.03|num_diffusion_steps=1,0.03,1,32.5116,41.7978,-9.2861,635.3702,0.4916,0.3070,55.41
+tau=0.03|num_diffusion_steps=2,0.03,2,33.7968,38.7326,-4.9358,429.7542,0.5317,0.3091,56.17
+tau=0.03|num_diffusion_steps=3,0.03,3,29.2997,33.2631,-3.9634,352.4604,0.5284,0.2920,57.72
+tau=0.03|num_diffusion_steps=5,0.03,5,32.4999,33.9650,-1.4650,269.5721,0.5561,0.3056,57.84
+tau=0.03|num_diffusion_steps=8,0.03,8,30.4581,31.3296,-0.8714,221.4968,0.5653,0.2978,60.52
+tau=0.03|num_diffusion_steps=12,0.03,12,29.8239,31.0379,-1.2139,218.9584,0.5698,0.2978,64.52
+tau=0.03|num_diffusion_steps=16,0.03,16,29.0286,29.6999,-0.6713,211.9128,0.5657,0.2937,66.57
+tau=0.03|num_diffusion_steps=20,0.03,20,31.0926,30.9427,0.1499,214.5619,0.5722,0.3039,70.20
