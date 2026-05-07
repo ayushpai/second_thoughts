@@ -7,9 +7,7 @@ A post-hoc refinement pipeline that combines autoregressive (AR) generation with
 ## Method
 
 **1. Draft Generation.**
-GPT-2 generates a continuation $\mathbf{x} = (x_1, \ldots, x_L)$ autoregressively. At each position $t$, the confidence is defined as:
-
-$$c_t = p_{\text{GPT-2}}(x_t \mid x_{<t})$$
+GPT-2 generates a continuation $\mathbf{x} = (x_1, \ldots, x_L)$ autoregressively.
 
 **2. Selective Masking.**
 Positions where $c_t < \tau$ are replaced with the mask token $\mathbf{m}$:
